@@ -27,8 +27,9 @@ from selenium.common.exceptions import UnexpectedAlertPresentException
 
 
 def get_geckodriver():
-    # prefer using edgedriver from path
-    gecko_path = shutil.which("edgedriver") or shutil.which("edgedriver.exe")
+    # prefer using chromedriver from path
+    gecko_path = shutil.which("chromedriver") or shutil.which("chromedriver.exe")
+
     if gecko_path:
         return gecko_path
 
